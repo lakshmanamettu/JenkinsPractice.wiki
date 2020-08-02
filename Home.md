@@ -7,4 +7,4 @@ Welcome to the JenkinsPractice wiki!
 * Creating Jobs in Jenkins Master
 * Creating Slaves/Nodes
 * Triggering Jobs in Jenkins using various Templates
-* Keywords: SCM POLL, CronServer Replacemnet, Executors, QuietPeriod, Job Configuration etc.
+* Keywords: SCM POLL, CronServer Replacement, Executors, QuietPeriod, Job Configuration etc.
