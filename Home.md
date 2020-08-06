@@ -69,6 +69,6 @@ Welcome to the JenkinsPractice wiki!\
 ### Conclusion:
               
 1. Performed Downstream Dependency on Some Jobs also divided jobs using view also got to know about pipe line triggering automaticallu           using continuous poll using this Repository.   
-2. Got know About Jenkins Automation toll for Continuous Integration Process
+2. Got to know About Jenkins Automation tool for Continuous Integration Process
 
 
